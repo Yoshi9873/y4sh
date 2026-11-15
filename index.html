@@ -378,8 +378,8 @@ Promise.race([document.fonts&&document.fonts.ready,new Promise(r=>setTimeout(r,2
 setTimeout(()=>{done('yt');done('dc')},5000);
 function ttl(){try{const d=yt.getVideoData();if(d&&d.title)mt.textContent=d.title}catch(e){}}
 function play(){if(!yt||!yt.playVideo){want=true;return}want=false;try{yt.unMute();yt.setVolume(0);yt.playVideo();let v=0;const f=setInterval(()=>{v+=3;try{yt.setVolume(v)}catch(e){}if(v>=60)clearInterval(f)},70)}catch(e){}}
-window.onYouTubeIframeAPIReady=()=>{yt=new YT.Player('yt',{width:'200',height:'112',videoId:'BD3ge5nBXWY',
- playerVars:Object.assign({autoplay:0,controls:0,disablekb:1,modestbranding:1,fs:0,playsinline:1,rel:0,loop:1,playlist:'BD3ge5nBXWY'},location.protocol.startsWith('http')?{origin:location.origin}:{}),
+window.onYouTubeIframeAPIReady=()=>{yt=new YT.Player('yt',{width:'200',height:'112',videoId:'M9IrNlJMJ8A',
+ playerVars:Object.assign({autoplay:0,controls:0,disablekb:1,modestbranding:1,fs:0,playsinline:1,rel:0,loop:1,playlist:'M9IrNlJMJ8A'},location.protocol.startsWith('http')?{origin:location.origin}:{}),
  events:{onReady:()=>{ttl();done('yt');if(want)play()},
   onStateChange:e=>{playing=e.data===1;mus.classList.toggle('on',playing);if(playing)ttl();if(e.data===0){yt.seekTo(0);yt.playVideo()}},
   onError:()=>{done('yt');mt.textContent='Music unavailable'}}})};
